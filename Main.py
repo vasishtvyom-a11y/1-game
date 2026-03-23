@@ -1,0 +1,6 @@
+print("HelloWorld")
+print("4")
+print("I am Vyom/n")
+print("I study at Codingal")
+print("hello,",5)
+print("Welocme",end="*")
